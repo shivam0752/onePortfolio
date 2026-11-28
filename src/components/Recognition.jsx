@@ -5,6 +5,17 @@ import { cn } from '@/lib/utils';
 
 const RECOGNITIONS = [
   {
+    id: 'rec-nextleap',
+    icon: '🏅',
+    title: 'Top PM Fellow',
+    isGradient: true,
+    issuer: 'NextLeap · Apr – Aug 2026 Cohort',
+    detail: 'Recognized as a Top PM Fellow at NextLeap for the April to August 2026 cohort.',
+    accent: '#a855f7',
+    accentRgb: '168, 85, 247',
+    link: 'https://nextleap.app/certificates/verify/nlcertd6gji8sslcjglkgn',
+  },
+  {
     id: 'rec-pm101',
     icon: '📜',
     title: 'Product Management 101',
@@ -234,7 +245,7 @@ export default function Recognition() {
           {/* Horizontal Scroll Container */}
           <div
             ref={scrollRef}
-            className="flex flex-row flex-nowrap justify-center gap-6 px-6 pb-4 overflow-x-auto snap-x snap-mandatory [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
+            className="flex flex-row flex-nowrap justify-start gap-6 px-6 pb-4 overflow-x-auto snap-x snap-mandatory [&::-webkit-scrollbar]:hidden [-ms-overflow-style:none] [scrollbar-width:none]"
           >
             {RECOGNITIONS.map((rec) => (
               <RecognitionCard key={rec.id} {...rec} />

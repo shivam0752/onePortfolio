@@ -4,6 +4,32 @@ import { cn } from '@/lib/utils';
 
 const EXPERIENCES = [
   {
+    id: 'paralleldots',
+    company: 'ParallelDots',
+    role: 'Project Coordinator',
+    duration: 'Sep 2026 – Present',
+    location: 'Remote, India',
+    tags: ['AI KPI Quality', 'Client Delivery', 'Stakeholder Reporting'],
+    metrics: [
+      { number: '3', label: 'concurrent client projects' },
+      { number: '10%', label: 'error reduction' },
+    ],
+    bullets: [
+      {
+        bold: 'End-to-End Delivery',
+        body: 'Run 3 client projects at the same time, from scoping to delivery: tracking milestones, clearing blockers and shipping on schedule.',
+      },
+      {
+        bold: 'Stakeholder Reporting',
+        body: 'Turn raw KPI data into findings for stakeholders, used in client performance reports.',
+      },
+      {
+        bold: 'AI Model Quality & KPI Tracking',
+        body: 'Track and quality-check KPIs for AI models that recognise products (SKUs) in shelf images, flagging performance drops and cutting errors by 10%.',
+      },
+    ],
+  },
+  {
     id: 'datacouch',
     company: 'DataCouch',
     role: 'Technical Executive (Acting PM)',
