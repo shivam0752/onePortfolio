@@ -52,7 +52,7 @@ export default function About() {
             </h2>
 
             <p className="font-body text-gray-300 text-base sm:text-lg leading-[1.85] max-w-xl mb-8">
-              I'm an AI-focused Product Manager with a Computer Science foundation, specializing in agentic workflows, intelligent automation, and end-to-end product execution. I've worked on product cycles from raw discovery to UAT and release, writing PRDs, shipping AI-native flows, and turning ambiguous problems into clear, buildable solutions.
+              I'm an AI-focused Product Analyst with a Computer Science foundation, specializing in agentic workflows, intelligent automation, and end-to-end product execution. I've worked on product cycles from raw discovery to UAT and release, writing PRDs, shipping AI-native flows, and turning ambiguous problems into clear, buildable solutions.
             </p>
 
             <motion.div
@@ -81,7 +81,7 @@ export default function About() {
                   Actively Looking
                 </span>
                 <span className="text-gray-500 font-body text-sm leading-relaxed">
-                  PM / AI PM / Product Analyst Roles · Open to Pan-India &amp; Remote
+                  APM / AI PM / Product Analyst Roles · Open to Pan-India &amp; Remote
                 </span>
               </div>
             </motion.div>
@@ -89,7 +89,7 @@ export default function About() {
 
           <div className="grid grid-cols-2 gap-4">
             {[
-              { label: 'Technical PM', value: 'CS', desc: 'Background' },
+              { label: 'Technical Professional', value: 'CS', desc: 'Background' },
               { label: 'YOE', value: '1.5+', desc: 'Timezones' },
               { label: 'Success', value: '99%', desc: 'Uptime target' },
               { label: 'National PM Challenge · Unstop', value: 'Top 3', desc: 'Sprint cycles' },
